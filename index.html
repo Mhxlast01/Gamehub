@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="GameHub — catalogue de jeux gratuits et légalement redistribuables.">
+<title>GameHub — Jeux gratuits</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="logo" href="#">GAME<span>HUB</span></a>
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#jeux">Jeux</a>
+    <a href="#categories">Catégories</a>
+    <a href="#apropos">À propos</a>
+  </nav>
+  <button class="menu" aria-label="Menu">☰</button>
+</header>
+
+<main id="accueil">
+<section class="hero">
+  <div class="hero-content">
+    <p class="eyebrow">🎮 TÉLÉCHARGEMENTS GRATUITS</p>
+    <h1>Ton univers de<br><span>jeux gratuits.</span></h1>
+    <p class="hero-text">Découvre des jeux gratuits, open source ou autorisés à la redistribution, directement depuis ton navigateur.</p>
+    <a class="primary-btn" href="#jeux">Explorer les jeux ↓</a>
+  </div>
+</section>
+
+<section class="toolbar" id="jeux">
+  <div>
+    <p class="eyebrow">CATALOGUE</p>
+    <h2>Les jeux disponibles</h2>
+  </div>
+  <div class="controls">
+    <input id="search" type="search" placeholder="🔎 Rechercher un jeu..." aria-label="Rechercher">
+    <select id="category">
+      <option value="all">Toutes les catégories</option>
+      <option value="Action">Action</option>
+      <option value="Aventure">Aventure</option>
+      <option value="RPG">RPG</option>
+      <option value="Course">Course</option>
+      <option value="Indé">Indé</option>
+    </select>
+  </div>
+</section>
+
+<section class="grid" id="gameGrid"></section>
+<p class="empty" id="empty">Aucun jeu ne correspond à ta recherche.</p>
+
+<section class="categories" id="categories">
+  <p class="eyebrow">EXPLORER</p>
+  <h2>Catégories</h2>
+  <div class="cat-grid">
+    <button data-cat="Action">⚔️ <b>Action</b><small>Combat & aventure</small></button>
+    <button data-cat="Aventure">🗺️ <b>Aventure</b><small>Explore de nouveaux mondes</small></button>
+    <button data-cat="RPG">🧙 <b>RPG</b><small>Personnages & progression</small></button>
+    <button data-cat="Course">🏎️ <b>Course</b><small>Vitesse & compétition</small></button>
+  </div>
+</section>
+
+<section class="about" id="apropos">
+  <div>
+    <p class="eyebrow">À PROPOS</p>
+    <h2>Un catalogue simple et gratuit.</h2>
+  </div>
+  <p>Ce modèle est prévu pour référencer des jeux dont tu possèdes les droits ou dont la licence autorise la redistribution. Pour chaque jeu, remplace le lien de téléchargement par son lien officiel ou ton propre fichier autorisé.</p>
+</section>
+</main>
+
+<footer>
+  <strong>GAMEHUB</strong>
+  <span>© 2026 — Jeux gratuits et légalement redistribuables.</span>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
